@@ -15,6 +15,9 @@ const classes = [
   "Primary 4",
   "Primary 5",
   "Primary 6",
+  "JHS 1",
+  "JHS 2",
+  "JHS 3"
 ];
 
 export default function EnquiryForm({ compact = false }: { compact?: boolean }) {

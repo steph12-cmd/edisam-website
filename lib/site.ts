@@ -4,19 +4,19 @@
 import { photos, type Photo } from "./images";
 
 export const siteConfig = {
-  name: "Edisam School",
+  name: "Edisam Educational Complex",
   shortName: "Edisam",
   tagline: "In God We Trust",
   description:
-    "Edisam School is an Educational Complex in Kumasi, Ghana, nurturing confident, curious and caring children.",
+    "Edisam Educational Complex is an educational institution in Kumasi, Ghana, nurturing confident, curious and caring children.",
   url: "https://www.edisamschool.com", // TODO: replace with your real domain
-  phone: "+233 55 650 1264" + ", " + "+233 24 375 6811", // TODO
+  phone: "+233 54 216 2399" + " , " + "+233 55 650 1264" + ", " + "+233 24 375 6811", // TODO
   phoneHref: "tel:+233556501264", // TODO
   email: "info@edisamschool.com", // TODO
   whatsapp: "233556501264", // TODO: international format, no + or spaces
   address: "P.O. Box KJ 221 Kumasi", // TODO: add street / area
   hours: [
-    { days: "Monday – Friday", time: "7:00 AM – 3:00 PM" },
+    { days: "Monday – Friday", time: "8:00 AM – 3:00 PM" },
     { days: "Saturday & Sunday", time: "Closed" },
   ],
   socials: [
@@ -38,34 +38,49 @@ export const navLinks = [
 
 export const programmes = [
   {
-    title: "Nursery & Kindergarten",
-    ages: "Ages 2 – 5",
+    title: "Nursery",
+    ages: "Nursery 1 – 2 · Ages 2 – 4",
+    subjects: ["Literacy", "Numeracy", "Coloring"],
     icon: "🧸",
     blurb:
-      "Play-based learning that builds language, number sense, motor skills and social confidence in a warm, safe setting.",
-    points: ["Phonics & early reading", "Numbers & shapes", "Creative play & music"],
+      "A gentle first step into school. Little ones learn through songs, stories and play while they settle into routines, make friends and discover how much fun learning can be.",
+    points: ["Songs, rhymes & storytelling", "Early numbers, colours & shapes", "Play, art & music"],
     photo: photos.nurseryFriends as Photo,
     alt: "Four young pupils in checked uniform standing together",
     position: "50% 38%",
   },
   {
-    title: "Lower Primary",
-    ages: "Basic 1 – 3 · Ages 6 – 8",
+    title: "Kindergarten",
+    ages: "KG 1 – 2 · Ages 4 – 6",
+    subjects: ["Literacy", "Numeracy", "Phonics", "Our world, Our People", "Creative Arts", "French", "Computing"],
+    icon: "🎨",
+    blurb:
+      "Children build the skills they need for primary school: reading their first words, counting with confidence and working happily with others, all through hands-on activities.",
+    points: ["Phonics & early reading", "Writing & number work", "Creative play & teamwork"],
+    photo: photos.pupilsGreenWall as Photo,
+    alt: "Young pupils in checked uniform standing in front of a green wall",
+    position: "50% 40%",
+  },
+  {
+    title: "Primary",
+    ages: "Basic 1 – 6 · Ages 6 – 12",
+    subjects: ["English", "Mathematics", "Science", "History", "Religious & Moral Education", "Creative Arts", "Computing", "French", "Twi"],
     icon: "📚",
     blurb:
-      "Strong foundations in literacy and numeracy, taught through stories, hands-on activities and encouraging teachers.",
-    points: ["English & Ghanaian Language", "Mathematics", "Our World, Our People"],
+      "Strong foundations in reading, writing and maths, supported by science, computing and creative arts. Caring teachers help every pupil grow in confidence, curiosity and good character.",
+    points: ["English & Ghanaian Language", "Mathematics & Science", "Computing & Creative Arts"],
     photo: photos.primaryGroup as Photo,
     alt: "A class of pupils in red PE kits posing together",
     position: "50% 50%",
   },
   {
-    title: "Upper Primary, JHS 1",
-    ages: "Basic 4 – 6, JHS 1 · Ages 9 – 12",
+    title: "JHS",
+    ages: "JHS 1 – 3 · Ages 12+",
+    subjects: ["English", "Mathematics", "Science", "Religious & Moral Education", "Social Studies", "Career Tech", "Computing", "Twi", "C.Arts" ],
     icon: "🔬",
     blurb:
-      "Deeper thinking, science and ICT skills, and leadership opportunities that prepare pupils for junior high school.",
-    points: ["Science & Computing", "Creative Arts", "Leadership & service"],
+      "Pupils deepen their subject knowledge, sharpen their study skills and prepare with confidence for the BECE, while growing into responsible young leaders.",
+    points: ["Core subjects & BECE preparation", "Science, ICT & Career Technology", "Leadership & service"],
     photo: photos.footballGroup as Photo,
     alt: "Older pupils gathered together on the football pitch",
     position: "50% 55%",
@@ -79,19 +94,10 @@ export const values = [
   { icon: "⭐", title: "Excellence", text: "High standards, with joy in learning." },
 ];
 
-export const activities = [
-  "Football",
-  "Music & Drama",
-  "Art & Craft",
-  "Computing Club",
-  "Cultural Dance",
-  "Spelling Bee",
-  "Library Time",
-  "Sports Day",
-];
+export const activities = ["Cadet", "Football Team", "Spelling Bee"];
 
 export const stats = [
-  { value: "Ages 2–12", label: "Nursery to JHS 1" },
+  { value: "Nursery to JHS", label: "One School, Every Stage" },
   { value: "Conducive", label: "Class sizes for personal care" },
   { value: "Safe", label: "Secure, supervised campus" },
   { value: "Caring", label: "Qualified, dedicated teachers" },
@@ -161,46 +167,47 @@ export const news = [
 ];
 
 export const staff = [
-  { name: "Proprietor / Director", role: "School Leadership" },
-  { name: "Head Teacher", role: "Academic Leadership" },
-  { name: "Head of Nursery", role: "Early Years" },
-  { name: "Head of Primary", role: "Primary Years" },
+  { name: "MR. Samuel Owiredu Addo", role: "School Propietor" },
+  { name: "MRS. Edith Addo", role: "School Propietress" },
+  { name: "MR. Charles Frimpong", role: "Head Teacher" },
+  { name: "MR. Epaphras Addo", role: "School Manager" },
 ];
 
 export const admissionSteps = [
   { title: "Enquire", text: "Send an enquiry online, call us or visit the school office." },
   { title: "Visit", text: "Tour the school and meet our teachers and leadership team." },
-  { title: "Assessment", text: "A friendly, informal chat or short assessment to find the right class." },
+  { title: "Assessment", text: "A Test to pass to find the right class" },
   { title: "Documents", text: "Submit the required documents and complete the registration form." },
   { title: "Welcome", text: "Pay fees, receive your uniform list and join the Edisam family." },
 ];
 
 export const documentsRequired = [
-  "Completed registration form",
+  "National Health Insurance Scheme Card (NHIS) ",
   "Birth certificate (copy)",
-  "Two passport-sized photographs",
-  "Immunisation / clinic record",
-  "Previous school report (for Primary entry)",
-  "Parent / guardian ID (copy)",
+  "Previous School Report",
+  
 ];
 
 // Placeholder fees — replace with real amounts before publishing.
-export const fees = [
-  { level: "Nursery", admission: "GH₵ X,XXX", term: "GH₵ X,XXX" },
-  { level: "Kindergarten", admission: "GH₵ X,XXX", term: "GH₵ X,XXX" },
-  { level: "Basic 1 – 3", admission: "GH₵ X,XXX", term: "GH₵ X,XXX" },
-  { level: "Basic 4 – 6", admission: "GH₵ X,XXX", term: "GH₵ X,XXX" },
-   { level: "JHS 1", admission: "GH₵ X,XXX", term: "GH₵ X,XXX" },
-];
+// School fees (confirmed by the school admin).
+export const admissionFee = {
+  amount: "GH₵ 800",
+  note: "One admission fee for every level, from Nursery to JHS.",
+};
 
+// Fees are charged per school day, depending on how the pupil gets to school.
+export const dailyFees = [
+  { option: "School bus", note: "For pupils who ride the school bus", amount: "GH₵ 15" },
+  { option: "Own transport", note: "For pupils whose parents bring them to school", amount: "GH₵ 13" },
+];
 export const faqs = [
   {
     q: "What ages do you accept?",
-    a: "We welcome children from about 2 years old into Nursery, up to Primary 6.",
+    a: "We welcome children from about 2 years old into Nursery, all the way to JHS.",
   },
   {
     q: "What is the school day like?",
-    a: "Lessons run in the morning and afternoon with supervised break, lunch and activity periods. Extended care is available until 5:00 PM.",
+    a: "Lessons run in the morning and afternoon with supervised break, lunch and activity periods.",
   },
   {
     q: "Do you follow the Ghanaian curriculum?",

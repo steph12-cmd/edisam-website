@@ -3,11 +3,18 @@ import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import EnquiryForm from "@/components/EnquiryForm";
-import { admissionSteps, documentsRequired, faqs, fees, siteConfig } from "@/lib/site";
+import {
+  admissionFee,
+  admissionSteps,
+  dailyFees,
+  documentsRequired,
+  faqs,
+  siteConfig,
+} from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Admissions",
-  description: `Apply to ${siteConfig.name} in Kumasi. See the admission process, required documents and fees for Nursery to Primary 6.`,
+  description: `Apply to ${siteConfig.name} in Kumasi. See the admission process, required documents and fees for Nursery to JHS.`,
 };
 
 export default function AdmissionsPage() {
@@ -61,27 +68,36 @@ export default function AdmissionsPage() {
           <Reveal delay={100}>
             <div className="h-full rounded-3xl bg-white p-8 shadow-sm">
               <h2 className="font-display text-2xl font-bold text-maroon-800">School fees</h2>
-              <div className="mt-5 overflow-x-auto">
-                <table className="w-full min-w-[420px] text-left text-sm">
-                  <thead>
-                    <tr className="border-b border-brown-100 text-brown-500">
-                      <th className="py-2 pr-4 font-semibold">Level</th>
-                      <th className="py-2 pr-4 font-semibold">Admission</th>
-                      <th className="py-2 font-semibold">Per term</th>
-                    </tr>
-                  </thead>
-                  <tbody className="text-maroon-800">
-                    {fees.map((f) => (
-                      <tr key={f.level} className="border-b border-brown-100/60 last:border-0">
-                        <td className="py-3 pr-4 font-semibold">{f.level}</td>
-                        <td className="py-3 pr-4">{f.admission}</td>
-                        <td className="py-3">{f.term}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+              <div className="mt-5 rounded-2xl bg-cream-100 p-5">
+                <p className="text-xs font-bold uppercase tracking-widest text-brown-500">
+                  Admission fee
+                </p>
+                <p className="mt-1 font-display text-3xl font-bold text-maroon-700">
+                  {admissionFee.amount}
+                </p>
+                <p className="mt-1 text-sm text-brown-700">{admissionFee.note}</p>
               </div>
-                
+
+              <h3 className="mt-6 text-sm font-bold uppercase tracking-widest text-brown-500">
+                Daily fees
+              </h3>
+              <ul className="mt-2 divide-y divide-brown-100">
+                {dailyFees.map((f) => (
+                  <li key={f.option} className="flex items-center justify-between gap-4 py-3">
+                    <div className="min-w-0">
+                      <p className="font-semibold text-maroon-800">{f.option}</p>
+                      <p className="text-sm text-brown-700">{f.note}</p>
+                    </div>
+                    <p className="shrink-0 text-right">
+                      <span className="font-display text-xl font-bold text-maroon-700">{f.amount}</span>
+                      <span className="block text-xs text-brown-500">per day</span>
+                    </p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-xs text-brown-500">
+                Contact the school office for payment details.
+              </p>
             </div>
           </Reveal>
         </div>

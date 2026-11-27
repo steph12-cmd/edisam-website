@@ -34,9 +34,9 @@ export default function AboutPage() {
                 {/* TODO: replace with the real founding story, year and founder */}
               </p>
               <p>
-                What began as a small nursery in Kumasi has grown into a
-                trusted nursery and primary school, known for caring teachers,
-                good discipline and pupils who love to learn.
+                Since 2023, Edisam School has welcomed children from nursery through
+                JHS , building a reputation for caring teachers, good discipline and
+                pupils who love to learn.
               </p>
               <p>
                 We hold on to the values that made us who we are while

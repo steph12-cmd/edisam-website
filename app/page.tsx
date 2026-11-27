@@ -17,7 +17,7 @@ import {
 } from "@/lib/site";
 
 export default function HomePage() {
-  const marquee = [...activities, ...activities];
+const marquee = [...activities, ...activities, ...activities, ...activities];
 
   return (
     <>
@@ -28,15 +28,15 @@ export default function HomePage() {
         <div className="container-x relative grid items-center gap-12 py-16 lg:grid-cols-2 lg:py-24">
           <div>
             <p className="mb-4 inline-block rounded-full bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-brown-600 shadow-sm">
-              Educational Complex · Kumasi
+              In God We Trust 
             </p>
-            <h1 className="font-display text-4xl font-bold leading-tight text-maroon-800 sm:text-5xl lg:text-6xl">
-              {siteConfig.name}
-              <span className="mt-2 block text-brown-500">{siteConfig.tagline}.</span>
+                        <h1 className="font-display text-4xl font-bold leading-tight text-maroon-800 sm:text-5xl lg:text-6xl">
+              Nurturing minds,
+              <span className="mt-2 block text-brown-500">building character.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-brown-700">
-              A warm, safe and inspiring place where children aged 2 to 12 learn,
-              play and grow into confident, caring and curious young people.
+              Edisam Educational complex raises future leaders from Nursery to JHS in Kumasi Ghana, with a balanced education that combines academic excellence
+              with caring teachers, good discipline and a strong trust in God.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link href="/admissions" className="btn-primary">
@@ -60,7 +60,7 @@ export default function HomePage() {
               />
             </div>
             <div className="absolute -bottom-6 left-4 rounded-2xl bg-white px-5 py-4 shadow-lg sm:-left-6">
-              <p className="font-display text-2xl font-bold text-maroon-700">Nursery – JHS 1</p>
+              <p className="font-display text-2xl font-bold text-maroon-700">Nursery – JHS </p>
               <p className="text-xs uppercase tracking-widest text-brown-500">Admissions open</p>
             </div>
           </div>

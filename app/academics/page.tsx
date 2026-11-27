@@ -1,52 +1,39 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import PageHero from "@/components/PageHero";
-import { photos } from "@/lib/images";
+import { photos, type Photo } from "@/lib/images";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import CtaBand from "@/components/CtaBand";
-import { activities, programmes, siteConfig } from "@/lib/site";
+import { programmes, siteConfig } from "@/lib/site";
+import Placeholder from "@/components/Placeholder";
+
+
 
 export const metadata: Metadata = {
   title: "Academics",
   description: `Explore the nursery, kindergarten and primary programmes at ${siteConfig.name}, Kumasi.`,
 };
 
-const subjects = {
-  "Nursery & Kindergarten": [
-    "Language & Literacy",
-    "Numeracy",
-    "Creative Activities",
-    "Our World, Our People",
-    "Physical Development",
-  ],
-  "Lower Primary": [
-    "English Language",
-    "Mathematics",
-    "Ghanaian Language",
-    "Our World, Our People",
-    "Creative Arts",
-    "Physical Education",
-  ],
-  "Upper Primary, JHS 1": [
-    "English Language",
-    "Mathematics",
-    "Science",
-    "Social Studies",
-    "Religious & Moral Education",
-    "History of Ghana",
-    "Creative Arts",
-  ],
-} as const;
 
-const schedule = [
-  { time: "7:00 AM", item: "Arrival and morning assembly" },
-  { time: "8:00 AM", item: "Core lessons" },
-  { time: "10:00 AM", item: "Break and snack time" },
-  { time: "10:30 AM", item: "Lessons and activities" },
-  { time: "12:30 PM", item: "Lunch and rest" },
-  { time: "1:30 PM", item: "Creative, sports or club time" },
-  { time: "3:00 PM", item: "Closing and pick-up (extended care to 5:00 PM)" },
+// Clubs shown on this page. Add a `photo` (from lib/images.ts) when you have one;
+// without it, a placeholder block is shown.
+const clubs: { title: string; text: string; photo?: Photo; alt?: string; position?: string }[] = [
+  {
+    title: "Cadet",
+    text: "Pupils learn discipline, teamwork and leadership, and take pride in representing their school.",
+  },
+  {
+    title: "Football Team",
+    text: "Pupils who love the game train together, learn fair play and play with team spirit.",
+    photo: photos.footballTeam,
+    alt: "Edisam pupils in football kits gathered together on the pitch",
+    position: "50% 50%",
+  },
+  {
+    title: "Spelling Bee",
+    text: "Friendly competitions that build vocabulary, spelling and the confidence to speak up in front of others.",
+  },
 ];
 
 export default function AcademicsPage() {
@@ -98,7 +85,7 @@ export default function AcademicsPage() {
                   <p className="mt-3 text-sm leading-relaxed text-brown-700">{p.blurb}</p>
                   <h4 className="mb-2 mt-5 text-sm font-bold text-maroon-800">Subjects</h4>
                   <ul className="space-y-1.5 text-sm text-brown-700">
-                    {subjects[p.title as keyof typeof subjects]?.map((s) => (
+                    {p.subjects.map((s) => (
                       <li key={s} className="flex items-center gap-2">
                         <span className="text-brown-500">•</span> {s}
                       </li>
@@ -111,31 +98,40 @@ export default function AcademicsPage() {
         </div>
       </section>
 
-      {/* Day */}
+            {/* Clubs & Activities */}
       <section className="py-20">
-        <div className="container-x grid gap-12 lg:grid-cols-2">
-          <Reveal>
-            <SectionHeading align="left" eyebrow="A Typical Day" title="Daily rhythm" />
-            <ol className="-mt-6 space-y-4">
-              {schedule.map((s) => (
-                <li key={s.time} className="flex gap-4">
-                  <span className="w-20 shrink-0 font-display text-lg font-bold text-brown-700">{s.time}</span>
-                  <span className="border-l-2 border-brown-100 pl-4 text-brown-700">{s.item}</span>
-                </li>
-              ))}
-            </ol>
-            {/* <p className="mt-4 text-xs text-brown-500">Sample timetable. Update with your real school hours.</p> */}
-          </Reveal>
-          <Reveal delay={100}>
-            <SectionHeading align="left" eyebrow="Clubs & Activities" title="Activities children love" />
-            <div className="-mt-6 flex flex-wrap gap-3">
-              {activities.map((a) => (
-                <span key={a} className="rounded-full bg-cream-200 px-5 py-2 text-sm font-semibold text-maroon-800">
-                  {a}
-                </span>
-              ))}
-            </div>
-          </Reveal>
+        <div className="container-x">
+          <SectionHeading
+            eyebrow="Clubs & Activities"
+            title="Activities children love"
+            text="Beyond the classroom, pupils grow through teamwork, discipline and friendly competition."
+          />
+          <div className="grid gap-6 md:grid-cols-3">
+            {clubs.map((c, i) => (
+              <Reveal key={c.title} delay={i * 100}>
+                <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-brown-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                  {c.photo ? (
+                    <div className="relative aspect-[4/3] w-full overflow-hidden">
+                      <Image
+                        src={c.photo.src}
+                        alt={c.alt ?? c.title}
+                        fill
+                        sizes="(min-width: 768px) 33vw, 100vw"
+                        className="object-cover"
+                        style={{ objectPosition: c.position }}
+                      />
+                    </div>
+                  ) : (
+                    <Placeholder label={c.title} className="aspect-[4/3] w-full" />
+                  )}
+                  <div className="p-6">
+                    <h3 className="font-display text-xl font-bold text-maroon-800">{c.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-brown-700">{c.text}</p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 
