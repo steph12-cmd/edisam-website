@@ -9,7 +9,7 @@ export const photos = {
   primaryGroup: { src: "/images/primary-class-group.jpg", width: 1280, height: 720 },
   footballGroup: { src: "/images/football-pitch-group.jpg", width: 1280, height: 720 },
   campusCourtyard: { src: "/images/campus-courtyard.jpg", width: 1280, height: 720 },
-  campusBuilding: { src: "/images/edisam-building.jpg", width: 1280, height: 720 },
+  campusBuilding: { src: "/images/edisam-building.jpeg", width: 1280, height: 720 },
   pupilsGreenWall: { src: "/images/pupils-green-wall.jpg", width: 960, height: 1280 },
   boysRedKits: { src: "/images/boys-red-kits.jpg", width: 1280, height: 960 },
   footballTeam: { src: "/images/football-team.jpg", width: 1280, height: 720 },
