@@ -118,7 +118,20 @@ export default function AboutPage() {
             {staff.map((s, i) => (
               <Reveal key={s.name} delay={i * 80}>
                 <div className="overflow-hidden rounded-3xl bg-white shadow-sm">
-                  <Placeholder label="Photo" className="aspect-[4/5] w-full" />
+                 {s.photo ? (
+                    <div className="relative aspect-[4/5] w-full">
+                      <Image
+                        src={s.photo}
+                        alt={`${s.name}, ${s.role}`}
+                        fill
+                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                        className="object-cover"
+                        style={{ objectPosition: "50% 20%" }}
+                      />
+                    </div>
+                  ) : (
+                    <Placeholder label="Photo" className="aspect-[4/5] w-full" />
+                  )}
                   <div className="p-5 text-center">
                     <h3 className="font-display text-lg font-bold text-maroon-800">{s.name}</h3>
                     <p className="text-sm text-brown-500">{s.role}</p>

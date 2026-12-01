@@ -166,11 +166,11 @@ export const news = [
   },
 ];
 
-export const staff = [
-  { name: "MR. Samuel Owiredu Addo", role: "School Propietor" },
-  { name: "MRS. Edith Addo", role: "School Propietress" },
-  { name: "MR. Charles Frimpong", role: "Head Teacher" },
-  { name: "MR. Epaphras Addo", role: "School Manager" },
+export const staff: { name: string; role: string; photo?: string }[] = [
+  { name: "MR. Samuel Owiredu Addo", role: "Proprietor / Director", photo: "/images/staff/proprietor.jpeg" },
+  { name: "MRS. Edith Addo", role: "Proprietress", photo: "/images/staff/proprietress.jpeg" },
+  { name: "MR. Charles Frimpong", role: "Head Teacher", photo: "/images/staff/head-teacher.jpeg" },
+  { name: "MR. Epaphras Addo", role: "School Manager", photo: "/images/staff/school-manager.jpeg" },
 ];
 
 export const admissionSteps = [
