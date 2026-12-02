@@ -111,7 +111,7 @@ export default function AboutPage() {
         <div className="container-x">
           <SectionHeading
             eyebrow="Our People"
-            title="Leeadership Team"
+            title="Leadership Team"
             text="Every child is guided by teachers who know them by name."
           />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
