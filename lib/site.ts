@@ -9,12 +9,12 @@ export const siteConfig = {
   tagline: "In God We Trust",
   description:
     "Edisam Educational Complex is an educational institution in Kumasi, Ghana, nurturing confident, curious and caring children.",
-  url: "https://www.edisamschool.com", // TODO: replace with your real domain
-  phone: "+233 54 216 2399" + " , " + "+233 55 650 1264" + ", " + "+233 24 375 6811", // TODO
-  phoneHref: "tel:+233556501264", // TODO
-  email: "info@edisamschool.com", // TODO
-  whatsapp: "233556501264", // TODO: international format, no + or spaces
-  address: "P.O. Box KJ 221 Kumasi", // TODO: add street / area
+  url: "https://www.edisam.org", 
+  phone: "+233 54 216 2399" + " , " + "+233 55 650 1264" + ", " + "+233 24 375 6811", 
+  phoneHref: "tel:+233556501264", 
+  email: "info@edisam.org", 
+  whatsapp: "233556501264", 
+  address: "P.O. Box KJ 221 Kumasi", 
   hours: [
     { days: "Monday – Friday", time: "8:00 AM – 3:00 PM" },
     { days: "Saturday & Sunday", time: "Closed" },
