@@ -20,7 +20,7 @@ export const siteConfig = {
     { days: "Saturday & Sunday", time: "Closed" },
   ],
   socials: [
-    { label: "Facebook", href: "https://facebook.com/" },
+    { label: "Facebook", href: "https://www.facebook.com/p/Edisam-Educational-Complex-100090876438583/" },
     { label: "Instagram", href: "https://instagram.com/" },
     { label: "Tiktok", href: "https://tiktok.com/" },
   ],
@@ -81,7 +81,7 @@ export const programmes = [
     blurb:
       "Pupils deepen their subject knowledge, sharpen their study skills and prepare with confidence for the BECE, while growing into responsible young leaders.",
     points: ["Core subjects & BECE preparation", "Science, ICT & Career Technology", "Leadership & service"],
-    photo: photos.footballGroup as Photo,
+    photo: photos.jhsPic as Photo,
     alt: "Older pupils gathered together on the football pitch",
     position: "50% 55%",
   },
@@ -104,65 +104,16 @@ export const stats = [
 ];
 
 export const news = [
-  {
-    slug: "new-term-begins",
-    category: "Announcement",
-    date: "2026-09-08",
-    title: "New term begins — welcome back!",
-    excerpt:
-      "Pupils returned this week with big smiles and new books. Read the term calendar and key reminders for parents.",
-    photo: photos.campusCourtyard as Photo,
-    alt: "The school courtyard and buildings",
-  },
-  {
-    slug: "inter-house-sports",
-    category: "Event",
-    date: "2026-11-14",
-    title: "Annual Inter-House Sports Day",
-    excerpt:
-      "Join us for a day of races, relays and school spirit. Parents and guardians are warmly invited to cheer on the pupils.",
-    photo: photos.footballTeam as Photo,
-    alt: "Pupils in football kits gathered on the pitch",
-  },
-  {
-    slug: "open-day",
-    category: "Admissions",
-    date: "2026-11-21",
-    title: "Open Day for prospective parents",
-    excerpt:
-      "Tour the classrooms, meet our teachers and learn how we support every child. Book your visit through the admissions page.",
-    photo: photos.campusBuilding as Photo,
-    alt: "The school building with the school bus outside",
-  },
-  {
-    slug: "cultural-day",
-    category: "Event",
-    date: "2026-12-05",
-    title: "Cultural Day celebration",
-    excerpt:
-      "Pupils will showcase Ghanaian music, dance and traditional dress in a colourful celebration of heritage.",
-    photo: photos.culturalCrown as Photo,
-    alt: "A girl in kente cloth and a gold crown at cultural day",
-  },
-  {
-    slug: "reading-week",
-    category: "Academics",
-    date: "2026-10-12",
-    title: "Reading Week was a success",
-    excerpt:
-      "From story circles to book swaps, pupils spent a joyful week discovering the magic of books.",
-    photo: photos.pupilsGreenWall as Photo,
-    alt: "Four young pupils in uniform in front of a green wall",
-  },
+  
   {
     slug: "end-of-term-concert",
     category: "Event",
-    date: "2026-12-12",
-    title: "End-of-term concert and prize giving",
+    date: "2026-12-18",
+    title: "Carols Day",
     excerpt:
       "An afternoon of performances and awards to celebrate the achievements of the term.",
-    photo: photos.culturalSpeaker as Photo,
-    alt: "A girl in traditional dress speaking into a microphone",
+    photo: photos.carolsPic as Photo,
+    alt: "A group of pupils in traditional dress performing at Carols Day",
   },
 ];
 
