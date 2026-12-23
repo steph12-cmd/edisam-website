@@ -21,8 +21,8 @@ export const siteConfig = {
   ],
   socials: [
     { label: "Facebook", href: "https://www.facebook.com/p/Edisam-Educational-Complex-100090876438583/" },
-    { label: "Instagram", href: "https://instagram.com/" },
-    { label: "Tiktok", href: "https://tiktok.com/" },
+
+    { label: "Tiktok", href: "https://www.tiktok.com/@edisam.educational?_r=1&_t=ZS-9CRF8E79oQM" },
   ],
 };
 
@@ -94,7 +94,7 @@ export const values = [
   { icon: "⭐", title: "Excellence", text: "High standards, with joy in learning." },
 ];
 
-export const activities = ["Cadet", "Football Team", "Spelling Bee"];
+export const activities = ["Cadet", "Football Team", ];
 
 export const stats = [
   { value: "Nursery to JHS", label: "One School, Every Stage" },
@@ -111,7 +111,7 @@ export const news = [
     date: "2026-12-18",
     title: "Carols Day",
     excerpt:
-      "An afternoon of performances and awards to celebrate the achievements of the term.",
+      "Our school came alive with song as pupils, teachers and parents gathered for Carols Day. The children sang carols and performed with joy and confidence, reminding us of the true meaning of Christmas. We thank every parent and guardian who came to share the day with us. From all of us at Edisam, we wish you a blessed Christmas and a happy New Year.",
     photo: photos.carolsPic as Photo,
     alt: "A group of pupils in traditional dress performing at Carols Day",
   },

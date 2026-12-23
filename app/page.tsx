@@ -8,16 +8,19 @@ import EnquiryForm from "@/components/EnquiryForm";
 import {
   activities,
   formatDate,
-  galleryItems,
-  news,
   programmes,
   siteConfig,
   stats,
   values,
 } from "@/lib/site";
+import { getGallery, getNews } from "@/lib/content";
 
-export default function HomePage() {
-const marquee = [...activities, ...activities, ...activities, ...activities];
+// Always show the latest photos and news from the admin panel
+export const dynamic = "force-dynamic";
+
+export default async function HomePage() {
+  const [gallery, news] = await Promise.all([getGallery(), getNews()]);
+  const marquee = [...activities, ...activities, ...activities, ...activities];
 
   return (
     <>
@@ -226,8 +229,8 @@ const marquee = [...activities, ...activities, ...activities, ...activities];
             text="A peek into the classrooms, playgrounds and celebrations that make our school special."
           />
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-            {galleryItems.slice(0, 8).map((g) => (
-              <div key={g.title} className="relative aspect-square overflow-hidden rounded-2xl">
+            {gallery.slice(0, 8).map((g) => (
+              <div key={g.photo.src} className="relative aspect-square overflow-hidden rounded-2xl">
                 <Image
                   src={g.photo.src}
                   alt={g.alt}
@@ -247,24 +250,40 @@ const marquee = [...activities, ...activities, ...activities, ...activities];
         </div>
       </section>
 
-      {/* NEWS */}
+            {/* NEWS */}
       <section className="bg-cream-100 py-20">
         <div className="container-x">
           <SectionHeading eyebrow="News & Events" title="What's happening at school" />
           <div className="grid gap-6 md:grid-cols-3">
             {news.slice(0, 3).map((n, i) => (
               <Reveal key={n.slug} delay={i * 100}>
-                <article className="h-full rounded-3xl border border-brown-100 bg-white p-6 shadow-sm">
-                  <div className="mb-3 flex items-center justify-between text-xs">
-                    <span className="rounded-full bg-cream-200 px-3 py-1 font-bold text-brown-700">
-                      {n.category}
-                    </span>
-                    <time dateTime={n.date} className="text-brown-500">
-                      {formatDate(n.date)}
-                    </time>
+                <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-brown-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                  <div className="relative aspect-[16/10] w-full">
+                    <Image
+                      src={n.photo.src}
+                      alt={n.alt}
+                      fill
+                      sizes="(min-width: 768px) 33vw, 100vw"
+                      className="object-cover"
+                      style={{ objectPosition: "50% 35%" }}
+                    />
                   </div>
-                  <h3 className="font-display text-xl font-bold text-maroon-800">{n.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-brown-700">{n.excerpt}</p>
+                  <div className="flex flex-1 flex-col p-6">
+                    <div className="mb-3 flex items-center justify-between text-xs">
+                      <span className="rounded-full bg-cream-200 px-3 py-1 font-bold text-brown-700">
+                        {n.category}
+                      </span>
+                      <time dateTime={n.date} className="text-brown-500">
+                        {formatDate(n.date)}
+                      </time>
+                    </div>
+                    <h3 className="font-display text-xl font-bold text-maroon-800">{n.title}</h3>
+                    {/* line-clamp-3 cuts the story after three lines */}
+                    <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-brown-700">{n.excerpt}</p>
+                    <Link href="/news" className="mt-auto pt-4 text-sm font-bold text-red-700 hover:text-maroon-800">
+                      Read more →
+                    </Link>
+                  </div>
                 </article>
               </Reveal>
             ))}

@@ -2,15 +2,18 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
-import { formatDate, news, siteConfig } from "@/lib/site";
+import { formatDate, siteConfig } from "@/lib/site";
+import { getNews } from "@/lib/content";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "News & Events",
   description: `Latest news, announcements and upcoming events from ${siteConfig.name}, Kumasi.`,
 };
 
-export default function NewsPage() {
-  const sorted = [...news].sort((a, b) => (a.date < b.date ? 1 : -1));
+export default async function NewsPage() {
+  const news = await getNews();
 
   return (
     <>
@@ -21,7 +24,7 @@ export default function NewsPage() {
       />
       <section className="py-20">
         <div className="container-x grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {sorted.map((n, i) => (
+          {news.map((n, i) => (
             <Reveal key={n.slug} delay={(i % 3) * 100}>
               <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-brown-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
                 <div className="relative aspect-[16/10] w-full overflow-hidden">

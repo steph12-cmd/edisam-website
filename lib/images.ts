@@ -26,4 +26,5 @@ export const photos = {
   outingPupilJet: { src: "/images/outing-pupil-jet.jpg", width: 960, height: 1280 },
   jhsPic: { src: "/images/jhs-pic.jpeg", width: 1280, height: 720 },
   carolsPic: { src: "/images/carols-pic.jpeg", width: 720, height: 720 },
+  cadetPic: { src: "/images/cadet.jpeg", width: 720, height: 720 },
 } as const satisfies Record<string, Photo>;

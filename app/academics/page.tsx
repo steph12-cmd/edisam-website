@@ -22,6 +22,9 @@ const clubs: { title: string; text: string; photo?: Photo; alt?: string; positio
   {
     title: "Cadet",
     text: "Pupils learn discipline, teamwork and leadership, and take pride in representing their school.",
+     photo: photos.cadetPic,
+    alt: "Edisam pupils in football kits gathered together on the pitch",
+    position: "50% 50%",
   },
   {
     title: "Football Team",
@@ -30,10 +33,7 @@ const clubs: { title: string; text: string; photo?: Photo; alt?: string; positio
     alt: "Edisam pupils in football kits gathered together on the pitch",
     position: "50% 50%",
   },
-  {
-    title: "Spelling Bee",
-    text: "Friendly competitions that build vocabulary, spelling and the confidence to speak up in front of others.",
-  },
+
 ];
 
 export default function AcademicsPage() {
@@ -74,7 +74,7 @@ export default function AcademicsPage() {
       {/* Levels */}
       <section className="bg-cream-100 py-20">
         <div className="container-x">
-          <SectionHeading eyebrow="Levels" title="From First Steps through JHS 1" />
+          <SectionHeading eyebrow="Levels" title="From First Steps through JHS " />
           <div className="grid gap-6 md:grid-cols-3">
             {programmes.map((p, i) => (
               <Reveal key={p.title} delay={i * 100}>
@@ -106,7 +106,7 @@ export default function AcademicsPage() {
             title="Activities children love"
             text="Beyond the classroom, pupils grow through teamwork, discipline and friendly competition."
           />
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2">
             {clubs.map((c, i) => (
               <Reveal key={c.title} delay={i * 100}>
                 <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-brown-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">

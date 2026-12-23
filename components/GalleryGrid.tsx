@@ -2,14 +2,14 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { galleryCategories, galleryItems } from "@/lib/site";
+import { galleryCategories, type GalleryItem } from "@/lib/site";
 
 type Category = (typeof galleryCategories)[number];
 
-export default function GalleryGrid() {
+export default function GalleryGrid({ items: allItems }: { items: GalleryItem[] }) {
   const [active, setActive] = useState<Category>("All");
   const items =
-    active === "All" ? galleryItems : galleryItems.filter((i) => i.category === active);
+    active === "All" ? allItems : allItems.filter((i) => i.category === active);
 
   return (
     <div>
@@ -40,7 +40,7 @@ export default function GalleryGrid() {
       <div className="columns-2 gap-4 md:columns-3 lg:columns-4">
         {items.map((item) => (
           <figure
-            key={item.title}
+            key={item.photo.src}
             className="group mb-4 break-inside-avoid overflow-hidden rounded-2xl bg-cream-200"
           >
             <Image

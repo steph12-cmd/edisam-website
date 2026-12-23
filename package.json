@@ -8,6 +8,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "firebase-admin": "^13.10.0",
     "next": "^15.5.0",
     "nodemailer": "^10.6.6",
     "react": "^19.0.0",
