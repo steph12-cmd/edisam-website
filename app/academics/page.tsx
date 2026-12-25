@@ -60,7 +60,7 @@ export default function AcademicsPage() {
           <Reveal delay={100}>
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl shadow-lg">
               <Image
-                src={photos.boysRedKits.src}
+                src={photos.heroClass.src}
                 alt="A line of Edisam pupils in red PE kits lined up against a pink wall"
                 fill
                 sizes="(min-width: 1024px) 50vw, 100vw"

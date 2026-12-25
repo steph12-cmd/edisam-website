@@ -2,7 +2,7 @@ export type Photo = { src: string; width: number; height: number };
 
 // Generated from the school photos. EXIF/location data removed.
 export const photos = {
-  heroClass: { src: "/images/hero-class-group.jpg", width: 1280, height: 960 },
+  heroClass: { src: "/images/hero-pic.jpeg", width: 1280, height: 960 },
   pupilsFriends: { src: "/images/pupils-two-friends.jpg", width: 960, height: 1280 },
   pupilsOnJet: { src: "/images/pupils-on-jet.jpg", width: 960, height: 1280 },
   nurseryFriends: { src: "/images/nursery-pic.jpeg", width: 960, height: 1280 },
@@ -24,7 +24,7 @@ export const photos = {
   facePainting: { src: "/images/face-painting.jpg", width: 720, height: 1280 },
   cottonCandy: { src: "/images/cotton-candy.jpg", width: 720, height: 1280 },
   outingPupilJet: { src: "/images/outing-pupil-jet.jpg", width: 960, height: 1280 },
-  jhsPic: { src: "/images/jhs-pic.jpeg", width: 1280, height: 720 },
+  jhsPic: { src: "/images/jhs-pic-2.jpeg", width: 1280, height: 720 },
   carolsPic: { src: "/images/carols-pic.jpeg", width: 720, height: 720 },
   cadetPic: { src: "/images/cadet.jpeg", width: 720, height: 720 },
 } as const satisfies Record<string, Photo>;
