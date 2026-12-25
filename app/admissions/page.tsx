@@ -46,60 +46,22 @@ export default function AdmissionsPage() {
         </div>
       </section>
 
-      {/* Documents + Fees */}
+            {/* Documents */}
       <section className="bg-cream-100 py-20">
-        <div className="container-x grid gap-10 lg:grid-cols-2">
-          <Reveal>
-            <div className="h-full rounded-3xl bg-white p-8 shadow-sm">
-              <h2 className="font-display text-2xl font-bold text-maroon-800">Documents required</h2>
-              <ul className="mt-5 space-y-3">
-                {documentsRequired.map((d) => (
-                  <li key={d} className="flex items-start gap-3 text-brown-700">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-maroon-700 text-[11px] text-white">
-                      ✓
-                    </span>
-                    {d}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
-
-          <Reveal delay={100}>
-            <div className="h-full rounded-3xl bg-white p-8 shadow-sm">
-              <h2 className="font-display text-2xl font-bold text-maroon-800">School fees</h2>
-              <div className="mt-5 rounded-2xl bg-cream-100 p-5">
-                <p className="text-xs font-bold uppercase tracking-widest text-brown-500">
-                  Admission fee
-                </p>
-                <p className="mt-1 font-display text-3xl font-bold text-maroon-700">
-                  {admissionFee.amount}
-                </p>
-                <p className="mt-1 text-sm text-brown-700">{admissionFee.note}</p>
-              </div>
-
-              <h3 className="mt-6 text-sm font-bold uppercase tracking-widest text-brown-500">
-                Daily fees
-              </h3>
-              <ul className="mt-2 divide-y divide-brown-100">
-                {dailyFees.map((f) => (
-                  <li key={f.option} className="flex items-center justify-between gap-4 py-3">
-                    <div className="min-w-0">
-                      <p className="font-semibold text-maroon-800">{f.option}</p>
-                      <p className="text-sm text-brown-700">{f.note}</p>
-                    </div>
-                    <p className="shrink-0 text-right">
-                      <span className="font-display text-xl font-bold text-maroon-700">{f.amount}</span>
-                      <span className="block text-xs text-brown-500">per day</span>
-                    </p>
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-4 text-xs text-brown-500">
-                Contact the school office for payment details.
-              </p>
-            </div>
-          </Reveal>
+        <div className="container-x">
+          <div className="mx-auto max-w-2xl rounded-3xl bg-white p-8 shadow-sm">
+            <h2 className="font-display text-2xl font-bold text-maroon-800">Documents required</h2>
+            <ul className="mt-5 space-y-3">
+              {documentsRequired.map((d) => (
+                <li key={d} className="flex items-start gap-3 text-brown-700">
+                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-maroon-700 text-[11px] text-white">
+                    ✓
+                  </span>
+                  {d}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 

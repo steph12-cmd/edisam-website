@@ -60,7 +60,58 @@ export const programmes = [
     photo: photos.pupilsGreenWall as Photo,
     alt: "Young pupils in checked uniform standing in front of a green wall",
     position: "50% 40%",
+  }, 
+  {
+    title: "Primary",
+    ages: "Basic 1 – 6 · Ages 6 – 12",
+    subjects: ["English", "Mathematics", "Science", "History", "Religious & Moral Education", "Creative Arts", "Computing", "French", "Twi"],
+    icon: "📚",
+    blurb:
+      "Strong foundations in reading, writing and maths, supported by science, computing and creative arts. Caring teachers help every pupil grow in confidence, curiosity and good character.",
+    points: ["English & Ghanaian Language", "Mathematics & Science", "Computing & Creative Arts"],
+    photo: photos.primaryGroup as Photo,
+    alt: "A class of pupils in red PE kits posing together",
+    position: "50% 50%",
   },
+  {
+    title: "JHS",
+    ages: "JHS 1 – 3 · Ages 12+",
+    subjects: ["English", "Mathematics", "Science", "Religious & Moral Education", "Social Studies", "Career Tech", "Computing", "Twi", "C.Arts" ],
+    icon: "🔬",
+    blurb:
+      "Pupils deepen their subject knowledge, sharpen their study skills and prepare with confidence for the BECE, while growing into responsible young leaders.",
+    points: ["Core subjects & BECE preparation", "Science, ICT & Career Technology", "Leadership & service"],
+    photo: photos.jhsPic as Photo,
+    alt: "Older pupils gathered together on the football pitch",
+    position: "50% 55%",
+  },
+];
+
+export const programmesHomepage = [
+  {
+    title: "Pre-School",
+    ages: "Nursery 1 – 2 · Kindergarten · Ages 2 – 6",
+    subjects: ["Literacy", "Numeracy", "Coloring"],
+    icon: "🧸",
+    blurb:
+      "A gentle first step into school. Little ones learn through songs, stories and play while they settle into routines, make friends and discover how much fun learning can be.",
+    points: ["Songs, rhymes & storytelling", "Early numbers, colours & shapes", "Play, art & music"],
+    photo: photos.nurseryFriends as Photo,
+    alt: "Four young pupils in checked uniform standing together",
+    position: "50% 38%",
+  },
+  /*{
+    title: "Kindergarten",
+    ages: "KG 1 – 2 · Ages 4 – 6",
+    subjects: ["Literacy", "Numeracy", "Phonics", "Our world, Our People", "Creative Arts", "French", "Computing"],
+    icon: "🎨",
+    blurb:
+      "Children build the skills they need for primary school: reading their first words, counting with confidence and working happily with others, all through hands-on activities.",
+    points: ["Phonics & early reading", "Writing & number work", "Creative play & teamwork"],
+    photo: photos.pupilsGreenWall as Photo,
+    alt: "Young pupils in checked uniform standing in front of a green wall",
+    position: "50% 40%",
+  }, */
   {
     title: "Primary",
     ages: "Basic 1 – 6 · Ages 6 – 12",
@@ -198,7 +249,7 @@ export const galleryItems: GalleryItem[] = [
   { title: "Bouncy castle fun", alt: "A colourful inflatable slide and bouncy castle in the school yard", category: "Fun Day", photo: photos.bouncyCastle },
   { title: "Class group photo", alt: "Pupils in red PE kits posing together against a pink wall", category: "Pupils", photo: photos.primaryGroup },
   { title: "Pupils in uniform", alt: "Four young pupils in checked school uniform in front of a green wall", category: "Pupils", photo: photos.pupilsGreenWall },
-  { title: "Prefects in kente sashes", alt: "Two pupil prefects wearing kente-style prefect sashes", category: "Pupils", photo: photos.prefectsPair },
+  { title: "Prefects in kente sashes", alt: "Two pupil prefects wearing kente-style prefect sashes", category: "Pupils", photo: photos.prefectsGirls },
   { title: "Playtime on the old jet", alt: "Pupils in school uniform playing on a yellow and grey jet display", category: "Outings", photo: photos.pupilsOnJet },
   { title: "Speaking at cultural day", alt: "A girl in traditional dress speaking into a microphone", category: "Cultural Day", photo: photos.culturalSpeaker },
   { title: "Wax-print outfit", alt: "A girl in a colourful wax-print outfit with her hand on her hip", category: "Cultural Day", photo: photos.culturalWaxPrint },

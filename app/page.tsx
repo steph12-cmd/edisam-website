@@ -4,11 +4,13 @@ import Reveal from "@/components/Reveal";
 import { photos } from "@/lib/images";
 import SectionHeading from "@/components/SectionHeading";
 import CtaBand from "@/components/CtaBand";
+import Counters from "@/components/Counters";
 import EnquiryForm from "@/components/EnquiryForm";
 import {
   activities,
   formatDate,
   programmes,
+  programmesHomepage,
   siteConfig,
   stats,
   values,
@@ -38,7 +40,7 @@ export default async function HomePage() {
               <span className="mt-2 block text-brown-500">building character.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-brown-700">
-              Edisam Educational complex raises future leaders from Nursery to JHS in Kumasi Ghana, with a balanced education that combines academic excellence
+              Edisam Educational complex raises future leaders from Nursery to JHS in Botentia, Kumasi-Ghana, with a balanced education that combines academic excellence
               with caring teachers, good discipline and a strong trust in God.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
@@ -70,17 +72,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* STATS */}
-      <section className="border-y border-brown-100 bg-white">
-        <div className="container-x grid grid-cols-2 gap-6 py-8 md:grid-cols-4">
-          {stats.map((s) => (
-            <div key={s.label} className="text-center">
-              <p className="font-display text-2xl font-bold text-maroon-700">{s.value}</p>
-              <p className="text-sm text-brown-600">{s.label}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+      <Counters />
 
       {/* ABOUT */}
       <section className="py-20">
@@ -89,7 +81,7 @@ export default async function HomePage() {
             <div className="grid grid-cols-2 gap-4">
               <div className="relative aspect-[3/4] overflow-hidden rounded-3xl">
                 <Image
-                  src={photos.pupilsFriends.src}
+                  src={photos.prefectsGirls.src}
                   alt="Two Edisam pupils in school uniform standing in front of the old buildings"
                   fill
                   sizes="(min-width: 1024px) 25vw, 45vw"
@@ -98,8 +90,8 @@ export default async function HomePage() {
               </div>
               <div className="relative mt-10 aspect-[3/4] overflow-hidden rounded-3xl">
                 <Image
-                  src={photos.pupilsOnJet.src}
-                  alt="Pupils in school uniform playing on a yellow and grey jet display"
+                  src={photos.prefectsBoys.src}
+                  alt="Two Edisam pupils in school uniform standing in front of the old buildings"
                   fill
                   sizes="(min-width: 1024px) 25vw, 45vw"
                   className="object-cover"
@@ -141,6 +133,18 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* STATS */}
+      <section className="border-y border-brown-100 bg-white">
+        <div className="container-x grid grid-cols-2 gap-6 py-8 md:grid-cols-4">
+          {stats.map((s) => (
+            <div key={s.label} className="text-center">
+              <p className="font-display text-2xl font-bold text-maroon-700">{s.value}</p>
+              <p className="text-sm text-brown-600">{s.label}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* PROGRAMMES */}
       <section className="bg-cream-100 py-20">
         <div className="container-x">
@@ -150,7 +154,7 @@ export default async function HomePage() {
             text="From a child's very first classroom to the end of primary school, we guide each step with care."
           />
           <div className="grid gap-6 md:grid-cols-3">
-            {programmes.map((p, i) => (
+            {programmesHomepage.map((p, i) => (
               <Reveal key={p.title} delay={i * 100}>
                 <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-brown-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
                   <div className="relative aspect-[16/10] w-full overflow-hidden">
