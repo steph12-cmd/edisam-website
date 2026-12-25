@@ -8,7 +8,7 @@ export const siteConfig = {
   shortName: "Edisam",
   tagline: "In God We Trust",
   description:
-    "Edisam Educational Complex is an educational institution in Kumasi, Ghana, nurturing confident, curious and caring children.",
+    "Edisam Educational Complex is an educational institution in n Botentia, Kumasi-Ghana, nurturing confident, curious and caring children with a balanced education that combines academic excellence with caring teachers, good discipline and a strong trust in God..",
   url: "https://www.edisam.org", 
   phone: "+233 54 216 2399" + " , " + "+233 55 650 1264" + ", " + "+233 24 375 6811", 
   phoneHref: "tel:+233556501264", 
